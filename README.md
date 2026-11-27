@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> Second-file/main
 # DisasterAid — Disaster Management & Emergency Response System
 
 > **MCA Academic Capstone Project**  
@@ -83,16 +87,58 @@ From the project root directory, run:
 ```bash
 npm run install-all
 ```
+<<<<<<< HEAD
 *(Or install in `server` and `client` individually via `npm install --prefix server` and `npm install --prefix client`)*
+=======
+*(Or install in `backend` and `frontend` individually:*
+```bash
+# Backend
+cd backend
+npm install
+
+# Frontend
+cd frontend
+npm install
+```
+*)*
+>>>>>>> Second-file/main
 
 ### 2. Seed the Database
 To populate the database with realistic disaster reports, help requests, shelters, relief inventory, alerts, and sample users:
 ```bash
+<<<<<<< HEAD
 npm run seed
 ```
 
 ### 3. Run the Full-Stack Application
 Start both backend API server and frontend development server concurrently:
+=======
+# From root directory:
+npm run seed
+
+# Or from backend directory:
+cd backend
+npm run seed
+```
+
+### 3. Run the Applications
+#### Option A: Run Independently (Recommended)
+**Backend API Server (Port 5000):**
+```bash
+cd backend
+npm run dev
+# or: npm start
+```
+
+**Frontend React Client (Port 5173):**
+```bash
+cd frontend
+npm run dev
+```
+
+#### Option B: Run Concurrently from Root
+Start both backend and frontend development servers together:
+>>>>>>> Second-file/main
 ```bash
 npm run dev
 ```
@@ -170,3 +216,10 @@ The application will be accessible at:
 
 ## 📜 Disclaimer
 *DisasterAid is an MCA academic prototype for disaster management research and coordination demonstration. For real-life emergencies, contact official emergency services (112 / 108 / 101).*
+<<<<<<< HEAD
+=======
+=======
+# Disaster-Aid
+A full-stack MERN-based Disaster Management System designed to manage disaster reports, emergency responses, rescue operations, and real-time information through an interactive web application.
+>>>>>>> bab5cfaa53d33ce0fcea8c1b53b53f8c21fd884f
+>>>>>>> Second-file/main
