@@ -1,0 +1,17 @@
+const express = require('express');
+const { body } = require('express-validator');
+const { register, login, refresh, logout, logoutAll, getMe, getSessions, revokeSession, updateProfile } = require('../controllers/authController');
+const { protect } = require('../middlewares/auth');
+const { authLimiter } = require('../middlewares/rateLimiter');
+const router = express.Router();
+const loginValidation = [body('email').isEmail().normalizeEmail().withMessage('Please provide a valid email'), body('password').isString().notEmpty().withMessage('Password is required'), body('selectedRole').optional().isIn(['admin', 'volunteer', 'citizen'])];
+router.post('/register', authLimiter, register);
+router.post('/login', authLimiter, loginValidation, login);
+router.post('/refresh', authLimiter, refresh);
+router.post('/logout', logout);
+router.post('/logout-all', protect, logoutAll);
+router.get('/me', protect, getMe);
+router.get('/sessions', protect, getSessions);
+router.delete('/sessions/:sessionId', protect, revokeSession);
+router.patch('/profile', protect, updateProfile);
+module.exports = router;
